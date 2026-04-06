@@ -1,6 +1,6 @@
 # Parallel A* Pathfinder
 
-A C++ implementation of the A* pathfinding algorithm, first written as a clean single-threaded baseline, then parallelized using a custom thread pool built on the C++ standard library. Written as a coding sample for disbelief.
+A C++ implementation of the A* pathfinding algorithm, first written as a clean single-threaded baseline, then parallelized using a custom thread pool built on the C++ standard library.
 
 ---
 
