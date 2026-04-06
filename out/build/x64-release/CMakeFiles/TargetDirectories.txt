@@ -1,0 +1,3 @@
+C:/Users/kinga/source/repos/parallel_astar/out/build/x64-release/CMakeFiles/parallel_astar.dir
+C:/Users/kinga/source/repos/parallel_astar/out/build/x64-release/CMakeFiles/edit_cache.dir
+C:/Users/kinga/source/repos/parallel_astar/out/build/x64-release/CMakeFiles/rebuild_cache.dir

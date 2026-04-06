@@ -1,0 +1,9 @@
+# ninja log v6
+12	716	7971366725058668	CMakeFiles/parallel_astar.dir/grid.cpp.obj	9de4fd0f3f9fdefa
+4	779	7971366725007560	CMakeFiles/parallel_astar.dir/parallel_astar.cpp.obj	cfff32bab27fe684
+19	963	7971366725126596	CMakeFiles/parallel_astar.dir/astar_single.cpp.obj	1dfef1d067594d16
+7	635	7971367801364355	CMakeFiles/parallel_astar.dir/thread_pool.cpp.obj	584473bc91c82871
+636	766	7971367807663852	parallel_astar.exe	9312e9cb159f4586
+21	999	7971368465020775	CMakeFiles/parallel_astar.dir/astar_parallel.cpp.obj	973de853563d99d2
+15	1128	7971368464955844	CMakeFiles/parallel_astar.dir/parallel_astar.cpp.obj	cfff32bab27fe684
+1128	1261	7971368476072734	parallel_astar.exe	e4771c8fd0d696f7
