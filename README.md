@@ -6,7 +6,7 @@ A C++ implementation of the A* pathfinding algorithm, first written as a clean s
 
 ## What This Project Does
 
-This program finds the shortest path between two points on a 2D grid, navigating around randomly generated obstacles. It then runs 500 of those searches back to back — first on a single thread, then distributing the work across 2, 4, 8, and 16 threads — and reports how much faster the parallel version runs.
+This program finds the shortest path between two points on a 2D grid, navigating around randomly generated obstacles. It then runs 500 of those searches back to back. First on a single thread, then distributing the work across 2, 4, 8, and 16 threads, and finally it reports how much faster the parallel version runs.
 
 The grid is read-only and shared across all threads with zero lock contention on the search itself, meaning threads never block each other while doing actual pathfinding work.
 
@@ -23,7 +23,7 @@ f(n) = g(n) + h(n)
 - `g(n)` — the known cost to reach this node from the start
 - `h(n)` — a heuristic estimate of the cost to reach the goal from here
 
-This project uses **Manhattan distance** as the heuristic, which is optimal for 4-directional grid movement. A* is guaranteed to find the shortest path as long as the heuristic never overestimates the true cost.
+This project uses Manhattan distance as the heuristic, which is optimal for 4-directional grid movement. A* is guaranteed to find the shortest path as long as the heuristic never overestimates the true cost.
 
 ### Why Parallelizing A* Is Non-Trivial
 
